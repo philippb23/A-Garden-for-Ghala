@@ -1266,3 +1266,39 @@ The creator refined the Beach-to-Leo puzzle concept. This section supersedes the
 ### Status and scope
 
 This is a design update, not an implementation claim. The two shell discoveries and calm Beach ambience work locally. The shell artwork is locked; message-based clues, the washed-up log reveal, three wooden pieces, the missing-piece trail, the four-piece manipulation puzzle, and the puzzle-gated passage remain to be implemented and tested. Do not change local code or assets during documentation-only updates.
+
+---
+
+## December 21, 2026 — Forgotten Gateway puzzle redesign
+
+The creator has replaced the previous four-piece wooden assembly puzzle with a circular, three-ring combination mechanism integrated into a freestanding doorway to another world. This section supersedes the November 25 four-piece puzzle and missing-piece-trail concept.
+
+### Current concept: The Forgotten Gateway
+
+- The destination is a **freestanding circular stone doorway** discovered in the Forgotten Forest. It is a portal/threshold to Leo's Hidden Clearing, not a mountain, cave, or ordinary stone wall.
+- The doorway should feel ancient, peaceful, and subtly magical, naturally belonging in the forest.
+- Its locking mechanism consists of **exactly three concentric rings**, each rotating independently.
+- Each ring has **three recognisable illustrated symbols** engraved around it. The preferred visual language is clear pictorial illustrations (for example, botanical and celestial imagery), not abstract invented glyphs.
+- The centre has an empty circular socket. A separate central artefact/medallion is missing and must be found in another part of the map, then brought back and inserted.
+- Written clue sentences are scattered throughout the map. They provide the information needed to align the rings; clues are environmental text discoveries, not a separate clue interface.
+- The intended result is one solvable combination with a deliberately manageable number of possibilities. The current three-position-per-ring idea would produce 27 combinations, but the exact rotation increments, symbol distribution, clue wording, and solution are not final.
+- When the centrepiece is inserted and the three rings are correctly aligned, the gateway activates/opens and allows entry into Leo's Hidden Clearing.
+- Leo's world should feel distinct beyond the doorway, with the warm autumn foliage and intimate clearing already established for his scene.
+
+### Visual direction and asset plan
+
+- Move away from the earlier dark, muddy forest-floor tablet and flat stone-disc appearance.
+- The desired direction is an elegant, monumental circular stone gateway, with a refined pale/warm limestone surface, subtle weathering, restrained moss, soft natural forest light, and a calm, enchanted atmosphere.
+- The mechanism must look integrated into the doorway itself, not like a decorative floor tile or a separate disc pasted onto a wall.
+- A concept image may be generated first to establish the overall composition. Production artwork will need separate layers/assets for the doorway/base, the three independently rotatable rings, and the central artefact so the browser can animate them.
+- The generated concept image and visual treatment are not approved/final yet. The creator rejected the first two circular tablet iterations and has only confirmed the circular doorway direction.
+
+### Superseded design
+
+- The previous four wooden puzzle pieces, three pieces beneath Beach driftwood, fourth-piece trail, and four-position assembly puzzle are no longer the active puzzle concept.
+- The Beach remains a calm exploration/clue-gathering area with its existing two shell discoveries and waves/seagulls ambience. Do not alter the shell artwork.
+- The earlier large driftwood reveal is no longer a required part of the main puzzle unless the creator later chooses to reuse it for another discovery.
+
+### Status
+
+This is a design decision only. No gateway artwork, separated ring assets, centrepiece, clue sentences, combination logic, animation, or unlock behaviour has been implemented or tested. Keep all coding and asset status factual; this documentation update changes no website code or local assets.

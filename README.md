@@ -32,11 +32,11 @@ The percentage represents progress across the whole experience, including scene 
 
 ### In progress / next priorities
 - Expand the Lily Clearing from one test lily to five special lilies, each with its own discovery and message.
-- Build the four-piece drag/rotate/move/arrange puzzle on the dedicated screen immediately before Leo's Clearing. Three pieces are planned beneath the washed-up Beach log; the fourth must be found elsewhere by following clues.
-- Add the concealed stone doorway and passage into Leo's Hidden Clearing.
+- Design and implement the Forgotten Gateway: a freestanding circular doorway to Leo's Hidden Clearing, secured by three independently rotating concentric rings with three illustrated symbols per ring.
+- Add the missing central artefact, discovered elsewhere in the map, and the puzzle-gated opening into Leo's Hidden Clearing.
 - Develop the remaining Forgotten Forest environment and path interactions.
-- Expand the Beach with message-based clues in the two existing shell discoveries (do not alter their artwork) and a planned washed-up log reveal containing three of the four wooden puzzle pieces; keep the Beach as an exploration area, not the main manipulation puzzle.
-- Give every puzzle piece multiple possible orientations so the arrangement and rotations require interpreting clues gathered around the garden. Finding and inserting the missing fourth piece completes the set; solving the mechanism opens Leo's Clearing. Exact piece shapes, clue wording, missing-piece location, and final solution remain undecided.
+- Keep the Beach as a calm exploration area; its existing shell discoveries may carry written clue sentences. Preserve the shell artwork and the tested waves/seagulls ambience.
+- Scatter written clue sentences throughout the map to explain the three-ring alignment. The initial idea is three possible positions per ring (27 combinations), but the exact symbol distribution, rotation increments, clues, and solution remain undecided.
 - Remove temporary testing shortcuts once the real progression and unlock sequence are ready.
 
 ### Final polish and testing
@@ -50,3 +50,17 @@ The percentage represents progress across the whole experience, including scene 
 - Keep the folder structure and relative asset paths intact.
 - Personal photos and private message content should remain out of the public repository unless permission to publish them has been given.
 - Update the completion estimate when meaningful project milestones are finished.
+
+
+## Current puzzle direction — December 21, 2026
+
+The active puzzle concept is the **Forgotten Gateway**, replacing the earlier four-piece wooden assembly design.
+
+- A freestanding circular stone doorway stands in the Forgotten Forest and leads to another world: Leo's Hidden Clearing.
+- Its lock has exactly three independently rotating concentric rings, each containing three recognisable illustrated symbols.
+- The centre has an empty socket for a missing circular artefact found elsewhere in the map.
+- Written clue sentences scattered across the garden explain the correct ring alignment.
+- The current target is a manageable combination space: three positions per ring (27 possible combinations), subject to final design.
+- Correctly inserting the centrepiece and aligning the rings opens the gateway.
+- The visual concept is not final. Production assets must separate the gateway, rotating rings, and centrepiece into layers.
+- This is design only; no new puzzle artwork or code has been implemented or tested.
