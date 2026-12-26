@@ -1,6 +1,6 @@
 # A Garden for Ghala --- Project Context
 
-*Last updated: November 25, 2026 — Beach clue-gathering direction and separate pre-Leo puzzle screen confirmed*
+*Last updated: December 26, 2026 — final three-day production plan and latest intro/forest/puzzle decisions
 
 This document is the canonical handover for the **A Garden for Ghala**
 project. Keep it in the root of the project repository and update it
@@ -1302,3 +1302,41 @@ The creator has replaced the previous four-piece wooden assembly puzzle with a c
 ### Status
 
 This is a design decision only. No gateway artwork, separated ring assets, centrepiece, clue sentences, combination logic, animation, or unlock behaviour has been implemented or tested. Keep all coding and asset status factual; this documentation update changes no website code or local assets.
+
+
+---
+
+## Authoritative handover update — December 26, 2026
+
+This dated update supersedes older schedules and any conflicting earlier design/progress notes in this file.
+
+### Deadline and scope
+- Birthday: **December 28, 2026**. The remaining development window is under three days.
+- Work in small, testable steps. Avoid new major features, lengthy asset searches, and prolonged visual-polish cycles.
+- The creator edits and tests website code locally on Windows in Chrome. Documentation updates on GitHub must not modify HTML, CSS, JavaScript, or assets.
+
+### Latest design decisions
+- **Welcome / Intro:** This should feel like the entrance to the forest, not a disconnected title screen. Find/use a forest entrance or archway photograph with a path leading into the trees. Copy direction:
+  - Title: “A Garden for Ghala”
+  - Subtitle: “A little world made just for you.”
+  - Supporting line: “A little world inspired by some of the things you love, filled with memories, discoveries, and little surprises along the way.”
+  - Button: “Enter the Garden”
+- **Forgotten Forest hub:** The forest photograph is now integrated locally. Do not use wooden signposts or card-like buttons. Use two floating storybook-style destination labels, The Beach on the cooler left and Lily Clearing on the warm, sunlit right. Keep the photograph dominant; labels should blend into the scene with restrained typography and subtle cool/warm light.
+- **Beach:** Existing La Push background, two shell discoveries/messages, saved state, wave fade-in/out, and randomized seagull calls are implemented locally. Finish/polish and test rather than rebuilding. Preserve shell artwork. No wind ambience.
+- **Lily Clearing:** One test special lily, counter, message reveal, and Discovery Journal are implemented locally. Expand to five unique special lilies with creator-approved messages and reliable journal/persistence behaviour.
+- **Forgotten Gateway:** Active design is a freestanding circular stone doorway in the Forgotten Forest. It has three independently rotating concentric rings, exactly three recognizable illustrated symbols on each ring, and an empty central socket for a separate artefact found elsewhere. Scatter clue sentences across the map. Three positions per ring (27 combinations) is the current target; exact symbol assignment, rotation increments, clues, and solution remain to be finalized. Correct alignment plus insertion of the artefact opens the passage to Leo's Hidden Clearing. This replaces the earlier four-piece wooden puzzle concept.
+- **Leo's Hidden Clearing:** Keep the existing autumn scene, cinematic entrance, three hanging-photo viewer, and Leo's meow/purr/breathing interactions intact. Test the final gateway connection into this scene.
+
+### Final schedule
+**December 26:** Finish Welcome/Intro, Forgotten Forest hub, and Beach polish/testing; verify navigation.
+**December 27:** Finish five lily discoveries and journal; finalize and implement the three-ring gateway and connect it to Leo.
+**December 28:** Critical fixes and end-to-end testing only. If necessary, simplify optional effects rather than sacrificing the working core journey.
+
+### Release priorities
+1. Reliable journey: Welcome → Forest → Beach/Lily → Gateway → Leo.
+2. Five special lily discoveries, personal messages, journal, and persistence.
+3. Understandable distributed clues and a solvable gateway.
+4. Existing Beach ambience and Leo interactions continue to work correctly.
+5. Responsive layout and final visual polish only after core functionality.
+
+No completion percentage should be increased until the corresponding feature has actually been implemented and tested. The older dates and milestone estimates elsewhere in this historical document are retained as history, not as the current schedule.
