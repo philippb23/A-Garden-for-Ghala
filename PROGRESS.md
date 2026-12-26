@@ -544,3 +544,35 @@ This is a design decision only. No gateway artwork, separated ring assets, centr
 - Personal/private content and photographs are not exposed publicly without approval.
 
 **Scope rule:** no new major features, no unnecessary asset hunts, and no extended polishing loops. Make each screen good enough, test it, and move on. Code and assets remain maintained locally by the creator; this documentation checkpoint does not synchronize website code.
+
+---
+
+## December 26, 2026 — Intro update and revised remaining sequence
+
+This is the latest checkpoint and supersedes the December 26 plan above where it differs.
+
+### Intro / Welcome — updated locally
+- The project title is now **“A Little World for Ghala”** (replacing “A Garden for Ghala” as the experience title).
+- Subtitle: **“A little world made just for you.”**
+- Supporting line: **“A little world inspired by some of the things you love, filled with memories, discoveries, and little surprises along the way.”**
+- Invitation line: **“Among the flowers and trees, little wonders and hidden secrets are waiting to be found.”** This replaces “Shall we wander?”
+- Button label: **“Enter the World”**; preserve the existing `enter-button` ID and Welcome → Forgotten Forest navigation.
+- The intro uses a Twilight-inspired Pacific Northwest / Forks-style evergreen woodland photograph with filtered warm light. The selected local asset is `assets/backgrounds/intro_page.jpg`; its relative CSS path was corrected and the creator confirmed that the image now loads.
+- Welcome styling was updated locally with a forest overlay, cream serif typography, staggered fade-in, and a restrained entrance button. Welcome animations are scoped to the welcome screen so global headings/paragraphs on other scenes are not unintentionally affected.
+- This is a local implementation checkpoint; the creator has not asked to upload website code or assets as part of this documentation update.
+
+### Latest work order
+1. **December 26:** Finish and test the Beach. Preserve the two existing shell illustrations, their discovery interactions/messages, saved state, wave ambience, and randomized seagull calls. No wind ambience.
+2. **Next:** Finish Lily Clearing, expanding the existing test-lily prototype to five unique discoveries and completing the journal/persistence behaviour.
+3. **Then:** Implement the Forgotten Gateway and its centre artefact, distribute environmental hints through the world, and connect successful completion to Leo's Hidden Clearing.
+4. **Before gifting on December 28:** End-to-end test the complete route and fix critical issues. Keep optional polish out of the critical path.
+
+### Current implementation status
+- Intro: updated locally; selected background path now loads in Chrome.
+- Beach: two shell discoveries and ambience are already present locally; final completion/testing remains.
+- Lily Clearing: one test special lily, discovery counter, message reveal, and journal exist locally; expansion to five lilies remains.
+- Forgotten Gateway: design agreed, implementation not yet confirmed.
+- Distributed hints: wording, placement, and implementation remain.
+- Leo's Hidden Clearing: existing scene and interactions should be preserved; final gateway entry must be tested.
+
+Do not infer that the GitHub website code/assets have been synchronized. This checkpoint updates documentation only.
