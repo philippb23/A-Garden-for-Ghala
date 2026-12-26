@@ -1,4 +1,4 @@
-# A Garden for Ghala
+# A Little World for Ghala
 
 A personal interactive birthday-gift experience built with HTML, CSS, and JavaScript.
 
@@ -6,34 +6,34 @@ A personal interactive birthday-gift experience built with HTML, CSS, and JavaSc
 
 For the live development state and short-term priorities, see [PROGRESS.md](./PROGRESS.md). For the full creative brief and handover, see [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md).
 
-## Current focus — December 26, 2026
+## Current focus — December 26, 2026 (evening)
 
-The remaining time is under three days. The priority is a complete, working experience rather than optional polish.
+The goal is a complete, working experience by the birthday. Prioritize small, testable steps and avoid optional redesigns.
 
 ### Current local progress
-- Welcome screen and navigation exist; the intro is being redesigned to feel like an entrance into the forest.
-- Forgotten Forest background is integrated. The hub is moving to floating storybook-style destination labels: Beach on the cooler left, Lily Clearing on the warm right.
-- Beach has two interactive shell discoveries, individual messages, saved state, ocean-wave ambience, and randomized seagull calls. It needs a final polish/test pass.
-- Lily Clearing has one working special test lily, discovery counter, message reveal, and Discovery Journal. It still needs five unique special lilies and final content.
-- Leo's Hidden Clearing has its autumn scene, cinematic entrance, three-photo viewer, and Leo's meow/purr/breathing interactions.
-- The new Forgotten Gateway is designed but not yet implemented: freestanding circular stone doorway, three rotating rings with three recognizable symbols each, and a separate centre artefact.
+- **Intro:** Updated locally to “A Little World for Ghala,” with the approved subtitle, supporting copy, invitation, and **Enter the World** button. The Twilight-inspired Pacific Northwest forest background at `assets/backgrounds/intro_page.jpg` now loads in Chrome.
+- **Forgotten Forest:** Forest hub and paths are in progress; keep the floating storybook-style destination labels rather than wooden signposts or cards.
+- **Beach:** Two shell discoveries/messages, saved state, wave ambience, and randomized seagull calls are implemented locally. Finish and test these; do not alter shell artwork and do not add wind ambience.
+- **Lily Clearing:** One test special lily, discovery counter, message reveal, and Discovery Journal are implemented locally. Expand to five unique special lilies and finish journal/persistence behaviour.
+- **Forgotten Gateway:** Agreed design is a freestanding circular stone doorway with three independently rotating rings, three recognizable symbols per ring, and a separate centre artefact. It is not implemented yet.
+- **Hints:** Environmental clue sentences still need to be written and placed throughout the world.
+- **Leo's Hidden Clearing:** Existing autumn scene and Leo interactions should be preserved; test the final gateway connection.
 
-### Immediate plan
-**December 26:** Finish intro, Forest hub, Beach polish, and navigation tests.
-
-**December 27:** Expand to five special lilies; finish the Discovery Journal; finalize and implement the three-ring Forgotten Gateway; connect it to Leo's clearing.
-
-**December 28:** Critical bug fixes and end-to-end testing. Simplify optional effects if time is short.
+### Immediate work order
+1. **December 26:** Finish and test the Beach.
+2. **Next:** Finish Lily Clearing and its five special discoveries/journal.
+3. **Then:** Implement the Forgotten Gateway, centre artefact, distributed hints, and progression into Leo's Clearing.
+4. **Before gifting on December 28:** Run an end-to-end test and fix critical issues.
 
 ## Project structure
-- index.html — page structure
-- css/ — styling
-- js/ — interactions and navigation
-- assets/ — backgrounds, images, and audio
+- `index.html` — page structure
+- `css/` — styling
+- `js/` — interactions and navigation
+- `assets/` — backgrounds, images, and audio
 
 ## Development notes
-- Open index.html directly in Chrome for local testing.
-- Keep relative asset paths intact.
-- The creator maintains code and assets locally and synchronizes them separately. A documentation update does not mean the repository's code/assets match the latest local copy.
+- Open `index.html` directly in Chrome for local testing.
+- Keep relative asset paths intact; CSS asset paths are relative to the CSS file.
+- The creator maintains code and assets locally and synchronizes them separately. Documentation updates do not mean the repository's code/assets match the latest local copy.
 - Keep private photographs and personal message content out of the public repository unless permission to publish them has been given.
 - Do not mark a feature complete until it has been implemented and tested.
