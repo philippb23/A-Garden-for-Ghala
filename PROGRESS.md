@@ -1,6 +1,6 @@
 # A Garden for Ghala — Progress
 
-*Last updated: December 21, 2026 — Circular Forgotten Gateway and three-ring combination puzzle selected; artwork and implementation not yet started*
+*Last updated: December 26, 2026 — final three-day production plan; intro/forest/Beach first, then lilies and Forgotten Gateway
 
 This is the living development log. For the full creative brief, see [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md). The latest navigation and storytelling decisions are recorded in [PROJECT_UPDATE_2026-11-14.md](./PROJECT_UPDATE_2026-11-14.md); that update supersedes the older forest-last progression.
 
@@ -492,3 +492,55 @@ The creator has replaced the previous four-piece wooden assembly puzzle with a c
 ### Status
 
 This is a design decision only. No gateway artwork, separated ring assets, centrepiece, clue sentences, combination logic, animation, or unlock behaviour has been implemented or tested. Keep all coding and asset status factual; this documentation update changes no website code or local assets.
+
+
+---
+
+## Current checkpoint — December 26, 2026
+
+**This section supersedes older schedules, completion estimates, and task lists above wherever they conflict.** Birthday: December 28, 2026. The remaining time is very limited, so prioritize a complete, working experience over optional polish.
+
+### Current status
+
+- **Forgotten Forest:** The new forest background is integrated locally. The hub uses two floating storybook-style destination labels rather than wooden signposts/cards: The Beach on the cooler left side and Lily Clearing on the warm, sunlit right side. The current layout is liked but still needs its final visual blending pass (remove/reduce emoji-like UI feel, use subtle cool vs. warm light, refine typography, and keep the background dominant). The forest screen is not yet declared finished.
+- **Intro / Welcome:** Existing welcome screen is present. A new direction is agreed: make it feel like the entrance to the forest, with a forest-archway/path photograph. Proposed copy:
+  - “A Garden for Ghala”
+  - “A little world made just for you.”
+  - “A little world inspired by some of the things you love, filled with memories, discoveries, and little surprises along the way.”
+  - Entry button: “Enter the Garden”
+  The background image and final copy/layout have not yet been integrated.
+- **Beach:** The La Push Beach scene, two shell discoveries with separate messages, saved discovery state, wave ambience, and randomized seagull calls are already implemented locally. Remaining work is a focused finish/polish and testing pass, not a rebuild. Preserve the existing shell artwork and audio behaviour; do not add wind ambience.
+- **Lily Clearing:** One special test lily, discovery counter, message reveal, and Discovery Journal are working locally. The remaining core task is to expand to five unique special lilies, add creator-approved messages and clue content, and verify journal/persistence/duplicate behaviour.
+- **Forgotten Gateway:** Design direction is selected but implementation has not started. It is a freestanding circular stone doorway in the Forgotten Forest, with three independently rotating concentric rings, exactly three recognizable illustrated symbols per ring, and an empty central socket for a separate artefact discovered elsewhere. Clue sentences are distributed around the map. Three positions per ring (27 combinations) is the current manageable target; exact symbols, clues, increments, and solution still need finalization. Solving and inserting the centrepiece opens the way to Leo's Hidden Clearing.
+- **Leo's Hidden Clearing:** Existing local implementation includes the autumn scene, cinematic entrance, three hanging photos/viewer, and Leo's meow/purr/breathing interactions. Preserve this working destination; test the gateway transition into it.
+
+### Updated short-term plan
+
+**December 26 — finish the opening and Beach**
+1. Finish the Welcome/Intro screen and its forest-entrance background/copy.
+2. Finish the Forgotten Forest hub's floating path labels and navigation.
+3. Do a focused Beach polish/test pass; keep existing shells and ambience.
+4. Verify Welcome → Forest → Beach/Lily navigation and returns.
+
+**December 27 — Lily Clearing and Gateway**
+1. Expand the Lily Clearing to five special discoveries, with journal and persistence working.
+2. Finalize the three-ring Forgotten Gateway symbols, clues, and solution.
+3. Implement the gateway interaction and centrepiece as simply as possible.
+4. Connect successful puzzle completion to Leo's Hidden Clearing.
+
+**December 28 — birthday / contingency**
+- Use remaining time for critical bug fixes and a complete end-to-end test.
+- If time runs short, simplify optional effects and nonessential content. Do not sacrifice a working navigation path and the core lily-to-gateway-to-Leo journey for decorative polish.
+
+### Definition of done for this release
+
+- Welcome screen leads naturally into the Forgotten Forest.
+- Both Forest destinations work and return navigation is reliable.
+- Beach shell discoveries and ambience work without continuing after leaving.
+- Five special lilies can be discovered, their messages can be revisited in the journal, and progress persists.
+- Gateway clues and three-ring solution are understandable; successful completion opens Leo's clearing.
+- Leo's existing interactions and photo viewer still work.
+- Desktop and at least one narrow/mobile viewport are checked.
+- Personal/private content and photographs are not exposed publicly without approval.
+
+**Scope rule:** no new major features, no unnecessary asset hunts, and no extended polishing loops. Make each screen good enough, test it, and move on. Code and assets remain maintained locally by the creator; this documentation checkpoint does not synchronize website code.
