@@ -57,3 +57,13 @@ The goal is a complete, working experience by the birthday. Prioritize small, te
 - **Next:** Finish/test the Beach, then add a separate hidden medallion beneath the Beach tree trunk. Collecting it should persist and later allow insertion into the Gateway's centre socket.
 - **Afterward:** Fix the shared ring pivot, implement medallion insertion and the Sun/North, Wind/West, Stars/East checks, then connect the Gateway to Leo.
 - All changes described here are local status/plans. This GitHub update changes documentation only, not website code or assets.
+
+
+## Latest local checkpoint — December 27, 2026 (Gateway and medallion)
+
+- **Gateway pivot:** Fixed locally. The creator confirmed the centred ring images now rotate around the correct shared pivot (`50.116% 44.229%`). Do not revisit it without a new issue.
+- **Ring controls:** All three rings rotate independently in 90-degree increments. The creator rejected 45-degree rotation for visual reasons.
+- **Puzzle solution:** Sun → NE, Wind → SW, Stars → SE. At zero degrees, those symbols start at NW, SE, and SE respectively. Validation must depend on current symbol locations, not click counts or click sequence.
+- **Medallion artwork:** Created externally and added locally as `assets/gateway/ghala-medallion-layer.png`. Its socket markup/CSS is in the gateway and the overall layout has been restored. Collection, insertion, persistence, and requirement checks are not implemented yet.
+- **Next:** Inspect the existing Beach tree/discovery JavaScript, then implement persistent medallion collection, socket insertion, location-based ring checks, and gateway activation into Leo's Hidden Clearing.
+- The creator maintains code and assets locally. This update changes documentation only.
