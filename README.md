@@ -47,3 +47,13 @@ The goal is a complete, working experience by the birthday. Prioritize small, te
 - **Next visual task:** Remove the original forest pixels from the gateway layers, leaving transparent backgrounds. Preserve the exact 1296 × 1213 px canvas and original alignment for every layer so the rings stack correctly over the new background.
 - **Puzzle logic:** The final three-ring symbols, compass alignments, three clues, and Beach-hidden medallion are specified in PROGRESS.md and PROJECT_CONTEXT.md. Rotation, artefact gating, and opening the passage to Leo still need implementation and testing.
 - Code and image assets are being edited locally by the creator; this documentation update does not synchronize website code or assets to GitHub.
+
+
+## Latest local checkpoint — December 27, 2026 (Beach and Gateway)
+
+- **Gateway HTML:** The stationary frame and all three ring image layers are now present in the Puzzle screen. Six controls rotate the rings independently in 90-degree increments.
+- **Gateway issue:** Rotation works, but the pivot is not at the circular socket centre. The attempted 55% horizontal transform-origin adjustment was unsuccessful. A correct shared pivot still needs to be calculated from the source artwork. Keep the aligned 1296 × 1213 px canvases unchanged.
+- **Beach:** Existing two shell discoveries/messages, saved state, ocean-wave fade, and randomized seagull calls remain the foundation. Preserve the shell artwork and do not add wind ambience.
+- **Next:** Finish/test the Beach, then add a separate hidden medallion beneath the Beach tree trunk. Collecting it should persist and later allow insertion into the Gateway's centre socket.
+- **Afterward:** Fix the shared ring pivot, implement medallion insertion and the Sun/North, Wind/West, Stars/East checks, then connect the Gateway to Leo.
+- All changes described here are local status/plans. This GitHub update changes documentation only, not website code or assets.
