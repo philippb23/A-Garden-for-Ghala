@@ -1427,3 +1427,49 @@ Finish transparent cutouts and background/layer alignment, then implement the sm
 4. Connect the solved Gateway to Leo's Hidden Clearing and test the complete route.
 
 The Beach medallion, tree interaction, corrected pivot, insertion mechanic, and final Gateway checks are planned/not yet confirmed implemented. The creator edits website code and assets locally; this documentation checkpoint does not upload or modify those files.
+
+
+---
+
+## Latest authoritative checkpoint — December 27, 2026 (Gateway progress)
+
+This update supersedes earlier December 27 notes wherever they describe the gateway pivot, ring positions, or current implementation status.
+
+### Confirmed local progress
+- The Forgotten Gateway remains a freestanding pale limestone circular doorway with a stationary frame and three independently rotating concentric image layers.
+- The creator replaced the original ring image filenames in the local HTML with the centred artwork files: `outer-ring-centred.png`, `middle-ring-centred.png`, and `inner-ring-centred.png`. The creator confirmed that the shared rotation pivot now looks correct. The current CSS pivot is `transform-origin: 50.116% 44.229%`; do not revisit or change it without a new reported issue.
+- The rings rotate independently in **90-degree increments**. Keep the 90-degree visual movement; the creator does not want 45-degree increments.
+- The gateway controls are arranged in a side panel beside the artwork. The latest CSS layout is working again after the medallion markup was corrected.
+- The centre artefact artwork has been created externally and added locally as `assets/gateway/ghala-medallion-layer.png`.
+- The current gateway HTML nests the medallion image inside `#gateway-socket`, with the image using `id="gateway-medallion"`. The socket is positioned absolutely over the gateway centre. The medallion is hidden until the socket receives an `inserted` class.
+- The medallion markup/CSS initially disrupted layout because the image was given the full-size `gateway-layer` class and the pasted markup had an extra closing `</div>`. This was corrected by giving the medallion its own socket wrapper and removing the extra closing tag. The original ring/control layout returned to its previous position.
+
+### Locked ring solution and validation approach
+- Each ring uses eight named compass locations as the conceptual puzzle positions, but the artwork should only rotate in 90-degree increments because 45-degree rotation looked visually poor.
+- At the rings' initial zero-degree orientation, the target symbols are located at:
+  - Sun: NW on the outer ring.
+  - Wind: SE on the middle ring.
+  - Stars: SE on the inner ring.
+- The required final symbol locations are:
+  - Sun → NE.
+  - Wind → SW.
+  - Stars → SE.
+- The creator explicitly wants validation based on the symbols' **current locations/orientations**, not on how many clicks or which sequence of left/right clicks were used. Do not implement click counters or a prescribed sequence. A full turn should return a ring to its original orientation.
+- The 90-degree ring rotation code exists locally. Correct location-based validation has been discussed but is **not yet implemented or tested**. Do not treat the earlier proposed 45-degree/index code as final.
+
+### Still to implement
+1. Add Beach tree/trunk interaction that reveals and collects the medallion. Preserve the Beach's two existing shell discoveries/messages, saved state, wave fade-in/out, randomized seagull calls, and no-wind-ambience decision.
+2. Persist whether the medallion has been collected.
+3. Allow the player to click the gateway centre socket to insert the medallion only after collection; persist insertion and display the medallion image in the socket.
+4. Implement location-based checks for Sun at NE, Wind at SW, and Stars at SE, using the actual 90-degree ring orientations.
+5. Replace the temporary `leo-button` testing shortcut with an activation/entry interaction. The gateway should unlock only when all three ring positions are correct and the medallion is inserted. Preserve the existing Leo navigation and nine-second cinematic entrance/breathing behaviour when connecting the final transition.
+6. Add non-spoiling hint feedback for missing conditions and test the complete route into Leo's Hidden Clearing.
+
+### Current HTML/CSS state and cautions
+- The socket is nested inside `.gateway-container`, after the three ring images. It must not use the full-size `.gateway-layer` class.
+- The socket positioning uses the same gateway artwork centre reference: left 50.116%, top 44.229%, with a 9% width and translate(-50%, -50%). Fine-tune only if the creator reports visual misalignment.
+- The creator plans to ask Claude to reorganise the CSS stylesheet for readability. This is only a planned cleanup; no Claude-generated stylesheet changes have been confirmed. Preserve the existing cascade and appearance if/when doing that cleanup.
+- The creator maintains all HTML, CSS, JavaScript, and assets locally. GitHub updates are documentation-only; do not imply that code or assets were uploaded.
+
+### Immediate next step
+Return to implementing the Beach medallion discovery. First inspect the existing Beach tree/discovery JavaScript so the new artefact can be added without breaking existing shell discoveries or ambience.
