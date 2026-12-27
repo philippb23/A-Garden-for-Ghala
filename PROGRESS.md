@@ -576,3 +576,37 @@ This is the latest checkpoint and supersedes the December 26 plan above where it
 - Leo's Hidden Clearing: existing scene and interactions should be preserved; final gateway entry must be tested.
 
 Do not infer that the GitHub website code/assets have been synchronized. This checkpoint updates documentation only.
+
+---
+
+## December 27, 2026 — Forgotten Gateway scene and background
+
+This is the latest local-work checkpoint and supersedes older gateway status notes above where they conflict.
+
+### Gateway artwork and layout — local progress
+- The creator has manually separated the approved gateway concept artwork into four PNG layers in assets/gateway/: ringless-ring.png (stationary stone frame), outer-ring.png, middle-ring.png, and inner-ring.png.
+- The separated layers were saved from the same source canvas at **1296 × 1213 px** so they can be overlaid in their original alignment. Their alignment/transparency still needs a browser check.
+- A new forest background image, assets/gateway/background.jpg, was added locally. Its dimensions are **3848 × 2165 px**.
+- The creator confirmed that the background image opens directly in Chrome and that a CSS absolute file:/// URL makes it appear on the Puzzle screen. The relative CSS path has not yet been confirmed; CSS asset paths resolve relative to the stylesheet location.
+- The Puzzle screen now has a larger gateway layout and the two existing controls have been moved into a side-control column so they are not pushed below the artwork. This is a local layout change; verify desktop and narrow-screen behaviour.
+- The creator still needs to remove/cut out the original forest/background pixels from the gateway artwork layers so the new background can show through transparently. Preserve each layer's original **1296 × 1213 px canvas and exact positioning** while creating transparency; do not crop the layers independently or the rings may misalign.
+- The current absolute file URL is a temporary local test, not a portable deployment path. Replace it with the correct relative path once the stylesheet's location is confirmed.
+
+### Final gateway puzzle specification
+- Freestanding pale limestone circular gateway with three independently rotating concentric rings.
+- Fixed N/E/S/W markings belong to the stationary outer stone frame; compass directions do not rotate.
+- Outer celestial ring: **Sun, Moon, Cloud, Mountain**.
+- Middle nature ring: **Flower, Leaf, Tree, Wind**.
+- Inner ring: **Butterfly, Bird, Deer, Stars**.
+- Clues: “The sun rises in the north” (Sun → North); “The wind blows from the west” (Wind → West); “The stars shine brightest from the east” (Stars → East).
+- A separate medallion/artefact is hidden underneath the tree on the Beach and must be inserted into the empty central socket.
+- The gateway opens to Leo's Hidden Clearing only when the artefact is inserted and all three alignments are correct.
+- Ring rotation, artefact collection/insertion, clue placement, and gateway opening are not yet confirmed implemented or tested.
+
+### Immediate remaining work
+1. Remove the old forest from the four gateway PNG layers while retaining transparent backgrounds and identical canvas dimensions/positioning.
+2. Verify the full-screen forest background and aligned gateway layers together in Chrome; replace the temporary absolute URL with a portable relative path.
+3. Implement/test ring rotation and the medallion requirement; then connect the solved gateway to Leo's Hidden Clearing.
+4. Keep the remaining work focused on core progression and an end-to-end test before the December 28 birthday. Do not spend the remaining time on optional visual polish.
+
+Code and assets remain local; this documentation checkpoint does not upload or modify website code or image assets.
