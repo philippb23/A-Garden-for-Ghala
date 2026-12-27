@@ -1373,3 +1373,31 @@ This note supersedes the earlier December 26 Welcome copy and work order whereve
 - Leo's existing scene and petting/audio interactions should be preserved.
 
 This is the latest handover note. Earlier historical plans and superseded intro wording remain in the document for history, but this section controls current work.
+
+---
+
+## Latest authoritative checkpoint — December 27, 2026
+
+This checkpoint supersedes older gateway concept/status descriptions above wherever they conflict.
+
+### Gateway artwork and scene
+- The approved Forgotten Gateway is a freestanding pale limestone circular doorway with three independently rotating concentric rings.
+- The creator manually extracted four PNG layers into assets/gateway/: ringless-ring.png (stationary frame), outer-ring.png, middle-ring.png, and inner-ring.png. Each was saved at **1296 × 1213 px** from the same source canvas to preserve alignment.
+- A separate forest background image, assets/gateway/background.jpg, is saved locally at **3848 × 2165 px**.
+- The creator confirmed the background image opens directly in Chrome. It displays on the Puzzle screen when referenced with an absolute local file:/// URL in CSS. The relative URL is still unresolved; remember that CSS URLs are relative to the CSS file, not index.html.
+- The gateway has been enlarged, and the two existing Puzzle controls have been moved into a side-control layout to avoid forcing the visitor to scroll below the gateway. This is locally implemented; test the layout at desktop and mobile widths.
+- **Next visual task:** cut out/remove the original forest pixels from the gateway PNG layers so only the stone frame/rings remain over transparent backgrounds and the new full-screen background is visible behind them. Keep all four PNGs on the same **1296 × 1213 px canvas**, preserving their original pixel positions. Do not trim/crop each layer separately.
+- The absolute file:/// CSS URL is only a local diagnostic workaround. Convert it to a correct relative path before sharing/deployment.
+
+### Locked puzzle design
+- Fixed compass markings N/E/S/W are engraved on the stationary stone frame.
+- Outer ring: Sun, Moon, Cloud, Mountain. Correct alignment: Sun at North.
+- Middle ring: Flower, Leaf, Tree, Wind. Correct alignment: Wind at West.
+- Inner ring: Butterfly, Bird, Deer, Stars. Correct alignment: Stars at East.
+- Exact clue wording: “The sun rises in the north”; “The wind blows from the west”; “The stars shine brightest from the east”.
+- A separate medallion/artefact is hidden underneath the tree on the Beach and must be inserted into the empty central socket.
+- The gateway opens to Leo's Hidden Clearing only after the artefact is inserted and all three symbols are correctly aligned.
+- Ring rotation, medallion collection/insertion, clue placement, and opening/transition logic remain unimplemented or unverified unless separately confirmed by the creator. Do not mark them complete prematurely.
+
+### Immediate priority
+Finish transparent cutouts and background/layer alignment, then implement the smallest reliable version of ring rotation, artefact gating, and the Leo transition. Prioritize a complete playable journey and end-to-end test over further artwork adjustments. The creator edits website code and assets locally; GitHub updates here are documentation-only.
