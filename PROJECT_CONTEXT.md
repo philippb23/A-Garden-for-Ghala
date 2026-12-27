@@ -1401,3 +1401,29 @@ This checkpoint supersedes older gateway concept/status descriptions above where
 
 ### Immediate priority
 Finish transparent cutouts and background/layer alignment, then implement the smallest reliable version of ring rotation, artefact gating, and the Leo transition. Prioritize a complete playable journey and end-to-end test over further artwork adjustments. The creator edits website code and assets locally; GitHub updates here are documentation-only.
+
+
+---
+
+## Latest authoritative checkpoint — December 27, 2026 (Beach and Gateway continuation)
+
+### Forgotten Gateway — local status
+- The Puzzle screen now has the four image layers in its HTML: `ringless-ring.png` (stationary frame), `outer-ring.png`, `middle-ring.png`, and `inner-ring.png`.
+- Each ring has clockwise and counterclockwise controls. The creator confirmed that all three rotate independently in 90-degree increments.
+- The rotation pivot is currently incorrect: the PNG canvas centre is not the actual circular socket centre. A trial `transform-origin: 55% 50%` adjustment did not solve it and moved the pivot in the wrong direction. The shared pivot must be calculated from the original artwork or implemented with a mathematically aligned common pivot. Do not guess further percentages or crop/resize the aligned artwork.
+- The existing side controls also include a temporary Leo testing shortcut and a return-to-Lily button. These are not final progression logic.
+- Keep the stationary stone frame fixed. Preserve all four image layers' common 1296 × 1213 px canvas and original alignment.
+
+### Beach — next active task
+- The Beach already has two shell discoveries/messages, saved state, wave fade-in/out, and randomized seagull calls. Preserve the shell artwork and existing behaviour; do not add wind ambience.
+- Finish the Beach interactions and test the existing discoveries, saved state, ambience, and return navigation.
+- Add the separate gateway centrepiece: a medallion/artefact hidden **under the tree trunk on the Beach**. The visitor should investigate the tree/trunk, uncover the medallion, and collect it. The discovery should persist when the visitor leaves and returns.
+- This medallion is separate from the three rotating rings and must later be inserted into the empty central socket of the Forgotten Gateway.
+
+### Immediate work order
+1. Finish and test the Beach.
+2. Implement and test the hidden medallion discovery beneath the Beach tree trunk, including persistence.
+3. Correct the Gateway's shared rotation pivot using the original artwork, then add medallion insertion and verify the three required alignments.
+4. Connect the solved Gateway to Leo's Hidden Clearing and test the complete route.
+
+The Beach medallion, tree interaction, corrected pivot, insertion mechanic, and final Gateway checks are planned/not yet confirmed implemented. The creator edits website code and assets locally; this documentation checkpoint does not upload or modify those files.
