@@ -37,3 +37,13 @@ The goal is a complete, working experience by the birthday. Prioritize small, te
 - The creator maintains code and assets locally and synchronizes them separately. Documentation updates do not mean the repository's code/assets match the latest local copy.
 - Keep private photographs and personal message content out of the public repository unless permission to publish them has been given.
 - Do not mark a feature complete until it has been implemented and tested.
+
+## Latest local checkpoint — December 27, 2026
+
+- **Intro:** Approved “A Little World for Ghala” welcome screen and forest background are implemented locally.
+- **Forgotten Gateway scene:** Four manually separated gateway PNG layers are saved locally in assets/gateway/ at 1296 × 1213 px: stationary frame, outer ring, middle ring, and inner ring.
+- **Gateway background:** assets/gateway/background.jpg (3848 × 2165 px) has been added locally and confirmed to display on the Puzzle screen using a temporary absolute local file URL in CSS. The portable relative path still needs to be corrected.
+- **Gateway layout:** Gateway enlarged; existing Puzzle controls moved to a side menu to avoid scrolling below the artwork. Local browser verification at different screen sizes remains.
+- **Next visual task:** Remove the original forest pixels from the gateway layers, leaving transparent backgrounds. Preserve the exact 1296 × 1213 px canvas and original alignment for every layer so the rings stack correctly over the new background.
+- **Puzzle logic:** The final three-ring symbols, compass alignments, three clues, and Beach-hidden medallion are specified in PROGRESS.md and PROJECT_CONTEXT.md. Rotation, artefact gating, and opening the passage to Leo still need implementation and testing.
+- Code and image assets are being edited locally by the creator; this documentation update does not synchronize website code or assets to GitHub.
